@@ -1,0 +1,27 @@
+Photographies de Genève utilisées sur le site (stockées localement, jamais en hotlink)
+Licence : Unsplash License (https://unsplash.com/license), usage commercial gratuit, attribution non obligatoire.
+TODO : remplacer à terme par des photographies propres au cabinet si souhaité.
+
+1. geneve-jet-d-eau-*.jpg / .webp  (hero, recadrée en portrait)
+   Le Jet d'eau et le phare des Pâquis, Genève
+   Photographe : Haut Risque (@hautrisque)
+   Source : https://unsplash.com/photos/white-lighthouse-beside-body-of-water-during-daytime-w2_AHa2vmuI
+   Licence : Unsplash License
+
+2. geneve-rade-*.jpg / .webp
+   La rade de Genève, la cathédrale Saint-Pierre et le Salève (recadrée)
+   Photographe : Bohodarov Matfei (@photoflip)
+   Source : https://unsplash.com/photos/city-skyline-with-lake-and-mountains-in-background-YpMC0bSV1Ys
+   Licence : Unsplash License
+
+3. geneve-toits-*.jpg / .webp  (recadrée)
+   Toits du centre de Genève, avec le Jet d'eau au loin
+   Photographe : Fabrice Smet (@dilbert01)
+   Source : https://unsplash.com/photos/a-view-of-a-large-building-with-a-dome-on-top-of-it-lc9VfNstmI8
+   Licence : Unsplash License
+
+Autres images
+- assets/img/farhat*.jpg/.webp : portrait de Farhat Selama, repris du site fiducompliance.ch
+  (portraitprofessionnelgenvefarhatselamaadvisorycompliancefiducompliance-3.png).
+- assets/img/logo-* : logo SELAMA Advisory, extrait du fichier original publié sur fiducompliance.ch
+  (fond papier supprimé, versions marine et blanche).
